@@ -16,3 +16,9 @@ me = me.capitalize()
 me = me.split(" ")
 
 print(me)
+
+#Benim adim Ismail 34 yasindayim ve Ankaraliyim
+#BENIM ADIM ISMAIL 34 YASINDAYIM VE ANKARALIYIM
+#benim adim ismail 34 yasindayim ve ankaraliyim
+#Benim adim ismail 34 yasindayim ve ankaraliyim
+#['Benim', 'adim', 'ismail', '34', 'yasindayim', 've', 'ankaraliyim']
